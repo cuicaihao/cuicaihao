@@ -28,6 +28,9 @@ Proficient in Python, Java, JavaScript, and C/C++, I build robust AI-powered sys
 
 📕 **Latest 10 Posts on My Blog**
 <!-- BLOG:START -->
+- [From Supplier to Shelf: How Modern Retail Networks Work](https://cuicaihao.github.io/posts/2026-12-19-from-supplier-to-shelf/)
+- [Goodwill Is Not Equality: Reflections on Possible Love](https://cuicaihao.github.io/posts/2026-12-19-goodwill-is-not-equality-possible-love/)
+- [Beyond Benchmark Scores: What to Test, Drawing on the NeurIPS 2026 Award Winners](https://cuicaihao.github.io/posts/2026-12-13-neurips-2026-best-papers/)
 - [ChatGPT Is More Than a Model: LLM Systems Engineering Through a Single Conversation](https://cuicaihao.github.io/posts/2026-11-22-chatgpt-mlops/)
 - [From 12V to 48V: When Does an EV Power Architecture Actually Need a Redesign?](https://cuicaihao.github.io/posts/2026-11-21-from-12v-to-48v-ev-power-architecture/)
 - [10x Faster Than Classic K-Means? Unpacking Meta&#39;s e-means](https://cuicaihao.github.io/posts/2026-11-21-e-means-kmeans-optimization/)
@@ -35,9 +38,6 @@ Proficient in Python, Java, JavaScript, and C/C++, I build robust AI-powered sys
 - [Misreading Charts: How Correct Numbers Lead to Wrong Decisions in Machine Learning](https://cuicaihao.github.io/posts/2026-11-14-model-comparison-visualizationzh/)
 - [Time Series Foundation Models - Google TimesFM &lpar;Part 2&rpar;: Synthetic Retail Experiments and Forecast Analysis](https://cuicaihao.github.io/posts/2026-11-08-timesfm-retail-controlled-experiments-and-multi-model-benchmark/)
 - [Time Series Foundation Models - Google TimesFM &lpar;Part 1&rpar;: Model, Algorithms, and Engineering Practice](https://cuicaihao.github.io/posts/2026-11-07-dissecting-google-timesfm-architecture-and-algorithms/)
-- [Should We Build a Foundation Model in a Forest of Trees? A Pragmatic Guide to Time Series Foundation Models](https://cuicaihao.github.io/posts/2026-11-01-time-series-foundation-models-vs-gbdt-practical-guide/)
-- [If Only AI Understands the Proof: When Machines Take Over Deduction and Code](https://cuicaihao.github.io/posts/2026-10-31-ai-math-understanding/)
-- [Retail Demand Forecasting with Graph Neural Networks: Mathematical Principles, Controlled Experiments, and Production Boundaries](https://cuicaihao.github.io/posts/2026-10-24-fsm-stochastic-gnn-retail-forecast/)
 <!-- BLOG:END -->
 ---
 
