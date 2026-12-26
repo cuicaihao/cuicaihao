@@ -28,6 +28,8 @@ Proficient in Python, Java, JavaScript, and C/C++, I build robust AI-powered sys
 
 📕 **Latest 10 Posts on My Blog**
 <!-- BLOG:START -->
+- [The Cost of Going Caseless: Risk Distributions and Trade-offs in Phone Protection](https://cuicaihao.github.io/posts/2026-12-26-phone-decision/)
+- [Turning Toward the Light](https://cuicaihao.github.io/posts/2026-12-25-turning-toward-the-light/)
 - [From Supplier to Shelf: How Modern Retail Networks Work](https://cuicaihao.github.io/posts/2026-12-19-from-supplier-to-shelf/)
 - [Goodwill Is Not Equality: Reflections on Possible Love](https://cuicaihao.github.io/posts/2026-12-19-goodwill-is-not-equality-possible-love/)
 - [Beyond Benchmark Scores: What to Test, Drawing on the NeurIPS 2026 Award Winners](https://cuicaihao.github.io/posts/2026-12-13-neurips-2026-best-papers/)
@@ -36,8 +38,6 @@ Proficient in Python, Java, JavaScript, and C/C++, I build robust AI-powered sys
 - [10x Faster Than Classic K-Means? Unpacking Meta&#39;s e-means](https://cuicaihao.github.io/posts/2026-11-21-e-means-kmeans-optimization/)
 - [Higher Scores, Worse Models? The Theoretical Limits of LLM Alignment](https://cuicaihao.github.io/posts/2026-11-15-how-far-can-llm-alignment-go-and-where-can-it-go-wrong/)
 - [Misreading Charts: How Correct Numbers Lead to Wrong Decisions in Machine Learning](https://cuicaihao.github.io/posts/2026-11-14-model-comparison-visualizationzh/)
-- [Time Series Foundation Models - Google TimesFM &lpar;Part 2&rpar;: Synthetic Retail Experiments and Forecast Analysis](https://cuicaihao.github.io/posts/2026-11-08-timesfm-retail-controlled-experiments-and-multi-model-benchmark/)
-- [Time Series Foundation Models - Google TimesFM &lpar;Part 1&rpar;: Model, Algorithms, and Engineering Practice](https://cuicaihao.github.io/posts/2026-11-07-dissecting-google-timesfm-architecture-and-algorithms/)
 <!-- BLOG:END -->
 ---
 
